@@ -1,6 +1,6 @@
 module github.com/whit3rabbit/phpmixer // Replace with your actual module path
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/VKCOM/php-parser v0.8.3-0.20220626004225-4f5cd69ae968
@@ -25,6 +25,6 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/subosito/gotenv v1.4.2 // indirect
 	golang.org/x/sys v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 )
